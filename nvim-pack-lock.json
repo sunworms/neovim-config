@@ -26,7 +26,7 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "lz.n": {
-      "rev": "f248560f3cd2081b1c960f6d0400dbfc585a4045",
+      "rev": "b2ba4e3cc35faa44e5bb56e95dc63b3fa7642ca4",
       "src": "https://github.com/lumen-oss/lz.n"
     },
     "mini.statusline": {
@@ -63,7 +63,7 @@
       "src": "https://github.com/lervag/vimtex"
     },
     "yazi.nvim": {
-      "rev": "8a6f6c3c1819ccdf2de546589b58dfafde23c2c0",
+      "rev": "eb50c6a95fdf375caec06911f6d6fcb3abb1b172",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
