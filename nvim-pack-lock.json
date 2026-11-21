@@ -25,6 +25,10 @@
       "rev": "dc7698f932792a764d3db95fedee26c38e728355",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
+    "lean.nvim": {
+      "rev": "5f759412341a370ac7a9e3308fb99d597f2970b3",
+      "src": "https://github.com/Julian/lean.nvim"
+    },
     "lz.n": {
       "rev": "b2ba4e3cc35faa44e5bb56e95dc63b3fa7642ca4",
       "src": "https://github.com/lumen-oss/lz.n"
