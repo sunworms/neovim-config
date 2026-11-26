@@ -211,7 +211,6 @@ vim.pack.add({
 	gh("nvim-lua/plenary.nvim"),
 	gh("chomosuke/typst-preview.nvim"),
 	gh("lervag/vimtex"),
-	gh("mikavilpas/yazi.nvim"),
 	gh("Julian/lean.nvim"),
 }, { load = function() end })
 

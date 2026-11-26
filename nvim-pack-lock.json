@@ -65,10 +65,6 @@
     "vimtex": {
       "rev": "90cd6619728df9f6161e5691ac247f0fe3437462",
       "src": "https://github.com/lervag/vimtex"
-    },
-    "yazi.nvim": {
-      "rev": "bced2bd28da24b61c55acb02d93f4f3a3be63d76",
-      "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
 }
