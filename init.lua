@@ -173,6 +173,7 @@ vim.pack.add({
 	gh("Mofiqul/adwaita.nvim"),
 })
 
+vim.g.adwaita_transparent = true
 vim.cmd.colorscheme("adwaita")
 
 vim.pack.add({
