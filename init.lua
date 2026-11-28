@@ -133,32 +133,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 vim.o.winborder = "rounded"
 
-local theme_file = vim.fn.expand("~/.cache/noctalia/colors.vim")
-
-local function apply_theme()
-	if vim.loop.fs_stat(theme_file) then
-		vim.cmd.source(theme_file)
-	else
-		vim.cmd.colorscheme("catppuccin")
-	end
-end
-
-vim.api.nvim_create_autocmd("UIEnter", {
-	once = true,
-	callback = apply_theme,
-})
-
-local signal = vim.uv.new_signal()
-signal:start(
-	"sigusr1",
-	vim.schedule_wrap(function()
-		require("lz.n").trigger_load("mini.statusline")
-		package.loaded["mini.statusline"] = nil
-		apply_theme()
-		require("mini.statusline").setup()
-	end)
-)
-
 vim.api.nvim_create_autocmd("FileType", {
 	callback = function(args)
 		local lang = vim.treesitter.language.get_lang(vim.bo[args.buf].filetype)
@@ -194,13 +168,17 @@ vim.api.nvim_create_autocmd("PackChanged", {
 	end,
 })
 
-vim.pack.add({ gh("lumen-oss/lz.n") })
+vim.pack.add({
+	gh("lumen-oss/lz.n"),
+	gh("Mofiqul/adwaita.nvim"),
+})
+
+vim.cmd.colorscheme("adwaita")
 
 vim.pack.add({
 	{ src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },
 	{ src = gh("saghen/blink.cmp"), version = vim.version.range("1.*") },
 	gh("rafamadriz/friendly-snippets"),
-	{ src = gh("catppuccin/nvim"), name = "catppuccin" },
 	gh("stevearc/conform.nvim"),
 	gh("ibhagwan/fzf-lua"),
 	gh("lewis6991/gitsigns.nvim"),
