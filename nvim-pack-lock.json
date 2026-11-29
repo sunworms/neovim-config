@@ -26,11 +26,11 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "lean.nvim": {
-      "rev": "6c0eef7a64a5ddff4889a8be19e4f6079c8cb55f",
+      "rev": "3e37a39482bcbad6519d564477a97b6520c26230",
       "src": "https://github.com/Julian/lean.nvim"
     },
     "lz.n": {
-      "rev": "e17deca39dabe0d9c274547c10c25e3c8352d5d2",
+      "rev": "f828dbbf9c25f093bbee2f846cade8e0b8b224d9",
       "src": "https://github.com/lumen-oss/lz.n"
     },
     "mini.statusline": {
