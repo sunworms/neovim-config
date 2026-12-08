@@ -189,7 +189,6 @@ vim.pack.add({
 	gh("nvim-lua/plenary.nvim"),
 	gh("chomosuke/typst-preview.nvim"),
 	gh("lervag/vimtex"),
-	gh("Julian/lean.nvim"),
 }, { load = function() end })
 
 require("lz.n").load("plugins")
