@@ -170,10 +170,14 @@ vim.api.nvim_create_autocmd("PackChanged", {
 
 vim.pack.add({
 	gh("lumen-oss/lz.n"),
-	gh("Mofiqul/adwaita.nvim"),
+	gh("Mofiqul/dracula.nvim"),
 })
 
-vim.cmd.colorscheme("adwaita")
+require("dracula").setup({
+	transparent_bg = true,
+})
+
+vim.cmd.colorscheme("dracula")
 
 vim.pack.add({
 	{ src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },
