@@ -17,11 +17,10 @@
   };
   nixpkgs = {
     pname = "nixpkgs";
-    version = "1c89083e451e891152365b799595cf7790a43325";
+    version = "27.05pre1143173.0e38b80e8995";
     src = fetchTarball {
-      url = "https://github.com/NixOS/nixpkgs/archive/1c89083e451e891152365b799595cf7790a43325.tar.gz";
-      sha256 = "sha256-Y1CiZ4SoBUjLQyQM/pY+rS2dXD3CHLPstF0lmOc73D4=";
+      url = "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz";
+      sha256 = "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=";
     };
-    date = "2026-10-30";
   };
 }
