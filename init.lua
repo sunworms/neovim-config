@@ -131,6 +131,33 @@ vim.api.nvim_create_autocmd("LspAttach", {
 	end,
 })
 
+
+-- Use Noctalia theme if available
+local theme_file = vim.fn.expand("~/.cache/noctalia/colors.vim")
+
+local function apply_theme()
+	if vim.loop.fs_stat(theme_file) then
+		vim.cmd.source(theme_file)
+	else
+		vim.cmd.colorscheme("catppuccin")
+	end
+end
+
+vim.api.nvim_create_autocmd("UIEnter", {
+	once = true,
+	callback = apply_theme,
+})
+
+local signal = vim.uv.new_signal()
+signal:start(
+	"sigusr1",
+	vim.schedule_wrap(function()
+		package.loaded["mini.statusline"] = nil
+		apply_theme()
+		require("mini.statusline").setup()
+	end)
+)
+
 vim.o.winborder = "rounded"
 
 vim.api.nvim_create_autocmd("FileType", {
@@ -170,14 +197,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
 
 vim.pack.add({
 	gh("lumen-oss/lz.n"),
-	gh("Mofiqul/dracula.nvim"),
 })
-
-require("dracula").setup({
-	transparent_bg = true,
-})
-
-vim.cmd.colorscheme("dracula")
 
 vim.pack.add({
 	{ src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },
