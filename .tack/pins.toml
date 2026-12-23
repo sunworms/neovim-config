@@ -1,0 +1,16 @@
+[tack]
+type = "flake"
+fetch_mode = "build"
+recomposable = true
+
+[shorturls]
+gh = "github:{path}"
+
+[all_follow]
+nixpkgs = ["nixpkgs", "nixpkgs-lib"]
+
+[inputs.nixpkgs]
+url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+
+[inputs.mnw]
+url = "gh:Gerg-L/mnw"
