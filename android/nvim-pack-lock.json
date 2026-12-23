@@ -1,7 +1,7 @@
 {
   "plugins": {
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "ddf3ac0b968a1d440eada8870ffcbdd0a2b9ecca",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     }
   }
