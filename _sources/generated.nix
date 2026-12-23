@@ -17,10 +17,10 @@
   };
   nixpkgs = {
     pname = "nixpkgs";
-    version = "27.05pre1143173.0e38b80e8995";
+    version = "27.05pre1143916.23bf3288d87f";
     src = fetchTarball {
-      url = "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz";
-      sha256 = "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=";
+      url = "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz";
+      sha256 = "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=";
     };
   };
 }
